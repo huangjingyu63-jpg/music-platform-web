@@ -1,0 +1,50 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: "Microsoft YaHei", sans-serif; background: #f7f7fa; color: #222; padding-bottom: 110px; }
+
+header { display: flex; align-items: center; gap: 16px; padding: 12px 20px; background: #c0392b; color: #fff; }
+.logo { font-size: 20px; font-weight: bold; }
+.search { flex: 1; }
+.search input { width: 100%; max-width: 420px; padding: 8px 12px; border: 0; border-radius: 16px; }
+header button { padding: 8px 16px; border: 1px solid #fff; background: transparent; color: #fff; border-radius: 16px; cursor: pointer; }
+
+main { max-width: 860px; margin: 0 auto; padding: 16px; }
+.banner { background: linear-gradient(120deg, #c0392b, #e67e22); color: #fff; border-radius: 12px; padding: 20px; margin-bottom: 20px; }
+.banner h2 { margin: 0 0 6px; }
+.banner p { margin: 0; opacity: .92; }
+
+.song-list { list-style: none; margin: 0; padding: 0; background: #fff; border-radius: 12px; overflow: hidden; }
+.song-list li { display: flex; align-items: center; gap: 12px; padding: 12px 16px; border-bottom: 1px solid #f0f0f0; cursor: pointer; }
+.song-list li:hover { background: #fdf3f2; }
+.song-list li.playing { background: #fdecea; }
+.song-list .idx { color: #999; width: 24px; text-align: center; }
+.song-list .title { flex: 1; }
+.song-list .artist { color: #777; font-size: 13px; }
+.song-list .fav { border: 0; background: none; font-size: 16px; cursor: pointer; color: #bbb; }
+.song-list .fav.on { color: #e67e22; }
+.empty { color: #888; }
+.hidden { display: none !important; }
+.muted { color: #777; font-size: 13px; }
+
+.player { position: fixed; left: 0; right: 0; bottom: 0; background: #fff; border-top: 1px solid #e5e5e5; display: flex; align-items: center; gap: 18px; padding: 12px 20px; flex-wrap: wrap; }
+.now { min-width: 150px; }
+.controls button { font-size: 18px; border: 0; background: #f0f0f0; width: 40px; height: 40px; border-radius: 50%; cursor: pointer; margin-right: 6px; }
+.controls button:hover { background: #fdecea; }
+.progress-wrap { flex: 1; display: flex; align-items: center; gap: 8px; min-width: 220px; font-size: 12px; color: #777; }
+.progress { flex: 1; height: 6px; background: #eee; border-radius: 3px; overflow: hidden; }
+#progressFill { height: 100%; width: 0; background: #c0392b; }
+.volume { font-size: 13px; color: #555; }
+
+.modal { position: fixed; inset: 0; background: rgba(0,0,0,.4); display: flex; align-items: center; justify-content: center; }
+.modal-card { background: #fff; border-radius: 12px; padding: 22px; width: 320px; }
+.modal-card label { display: block; margin-top: 10px; font-size: 14px; }
+.modal-card input { width: 100%; padding: 8px; margin-top: 4px; border: 1px solid #ccc; border-radius: 6px; }
+.modal-card .row { display: flex; gap: 10px; margin-top: 14px; }
+.modal-card button { flex: 1; padding: 9px; border: 0; border-radius: 6px; background: #c0392b; color: #fff; cursor: pointer; }
+.modal-card button.ghost { background: #eee; color: #333; }
+.err { color: #c0392b; font-size: 12px; min-height: 16px; margin-top: 2px; }
+#loginOk { color: #27ae60; }
+
+@media (max-width: 640px) {
+  header { flex-wrap: wrap; }
+  .player { gap: 10px; }
+}
